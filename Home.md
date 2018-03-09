@@ -1,3 +1,5 @@
+在終端機和visual studio code整合: <br>
+輸入以下步驟 <br>
 電腦名稱＄ ls <br>
 電腦名稱＄ git <br>
 電腦名稱＄ pwd 跑出位置 <br>
@@ -9,10 +11,11 @@
 完成 <br>
 
 
-
-pwd
-顯示出/Users/mac018/Desktop/tinachen168
-cd wd106b/
-git remote add  upstream https://github.com/tinachen168/wd106b.git
-git fetch upstream git pull upstream master
-顯示出From https://github.com/tinachen168/wd106b
+在visual studio code更新網頁: <br>
+輸入以下步驟 <br>
+電腦名稱＄ pwd <br>
+顯示出/Users/mac018/Desktop/tinachen168 <br>
+電腦名稱＄ cd wd106b/ <br>
+電腦名稱＄ git remote add  upstream https://github.com/tinachen168/wd106b.git <br>
+電腦名稱＄ git fetch upstream git pull upstream master <br>
+顯示出From https://github.com/tinachen168/wd106b <br>
