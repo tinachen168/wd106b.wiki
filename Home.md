@@ -19,3 +19,8 @@
 電腦名稱＄ git remote add  upstream https://github.com/tinachen168/wd106b.git <br>
 電腦名稱＄ git fetch upstream git pull upstream master <br>
 顯示出From https://github.com/tinachen168/wd106b <br>
+
+
+上課內容：<br>
+wd106b/example/01-html/  <br>  
+菜鳥教程－html5 <br>
