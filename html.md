@@ -1,11 +1,5 @@
 ```html
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="utf-8">
-<title>菜鳥打html</title>
-</head>
-<body>
+<br>
 
 <h1>這是我的學校</h1>
 <a href="http://www.nqu.edu.tw/cht/index.php?"><h1>金門大學</h1></a>
